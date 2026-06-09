@@ -1,0 +1,35 @@
+# Virtual Environment
+
+.venv/
+
+# Python Cache
+
+**pycache**/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment Variables
+
+.env
+
+# Vector Database
+
+vector_db/
+
+# Downloads
+
+downloads/
+
+# OS Files
+
+.DS_Store
+Thumbs.db
+
+# VS Code
+
+.vscode/
+
+# Temporary Files
+
+temp/
